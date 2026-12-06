@@ -9,6 +9,5 @@ Earlier: Kubernetes at Kaltura, Docker to Kubernetes at Ribbon, OpenStack at ECI
 More at https://paulroze.github.io
 
 <p align="center">
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=PaulRoze&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="165" alt="GitHub streak" src="https://streak-stats.demolab.com?user=PaulRoze&theme=tokyonight&hide_border=true" />
 </p>
